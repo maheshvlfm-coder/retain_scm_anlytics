@@ -1,0 +1,21 @@
+sku_id,sku_name,category,unit_cost,unit_price,units_per_case,shelf_life_days,default_service_level,active
+SKU001,Shampoo 500ml,Personal Care,38.0,48.64,6,180,0.95,True
+SKU002,Shampoo 750ml,Personal Care,44.35,58.54,12,270,0.97,True
+SKU003,Bath Soap 1000ml,Personal Care,50.7,68.95,18,360,0.98,True
+SKU004,Bath Soap 1250ml,Personal Care,57.05,73.02,6,450,0.99,True
+SKU005,Floor Cleaner 500ml,Home Care,63.4,83.69,12,540,0.95,True
+SKU006,Floor Cleaner 750ml,Home Care,69.75,94.86,18,180,0.97,True
+SKU007,Dish Wash 1000ml,Home Care,76.1,97.41,6,270,0.98,True
+SKU008,Dish Wash 1250ml,Home Care,82.45,108.83,12,360,0.99,True
+SKU009,Breakfast Cereal 500ml,Packaged Food,88.8,120.77,18,450,0.95,True
+SKU010,Breakfast Cereal 750ml,Packaged Food,95.15,121.79,6,540,0.97,True
+SKU011,Pasta 1000ml,Packaged Food,101.5,133.98,12,180,0.98,True
+SKU012,Pasta 1250ml,Packaged Food,107.85,146.68,18,270,0.99,True
+SKU013,Fruit Drink 500ml,Beverages,114.2,146.18,6,360,0.95,True
+SKU014,Fruit Drink 750ml,Beverages,120.55,159.13,12,450,0.97,True
+SKU015,Green Tea 1000ml,Beverages,126.9,172.58,18,540,0.98,True
+SKU016,Green Tea 1250ml,Beverages,133.25,170.56,6,180,0.99,True
+SKU017,Facial Tissue 500ml,Paper Goods,139.6,184.27,12,270,0.95,True
+SKU018,Facial Tissue 750ml,Paper Goods,145.95,198.49,18,360,0.97,True
+SKU019,Kitchen Towel 1000ml,Paper Goods,152.3,194.94,6,450,0.98,True
+SKU020,Kitchen Towel 1250ml,Paper Goods,158.65,209.42,12,540,0.99,True

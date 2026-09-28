@@ -1,0 +1,10 @@
+location_id,location_name,location_type,city,state_code,country_code,latitude,longitude,storage_capacity,active
+SUP01,Western Consumer Products,SUPPLIER,Ahmedabad,GJ,IN,23.0225,72.5714,,True
+SUP02,Deccan Home Essentials,SUPPLIER,Hyderabad,TS,IN,17.385,78.4867,,True
+CDC01,Nagpur Central DC,CENTRAL_DC,Nagpur,MH,IN,21.1458,79.0882,180000,True
+HUB01,Pune Regional Hub,HUB,Pune,MH,IN,18.5204,73.8567,55000,True
+HUB02,Indore Regional Hub,HUB,Indore,MP,IN,22.7196,75.8577,48000,True
+STR01,Pune Central Store,STORE,Pune,MH,IN,18.5314,73.8446,7000,True
+STR02,Nashik Road Store,STORE,Nashik,MH,IN,19.9975,73.7898,6200,True
+STR03,Indore Vijay Nagar Store,STORE,Indore,MP,IN,22.7533,75.8937,6800,True
+STR04,Bhopal MP Nagar Store,STORE,Bhopal,MP,IN,23.2332,77.4342,6100,True

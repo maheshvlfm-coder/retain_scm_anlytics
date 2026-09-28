@@ -1,0 +1,2 @@
+sku_id,sku_name,category,unit_cost,unit_price,units_per_case,shelf_life_days,default_service_level,active
+SKU-BAD-SL,Invalid service example,Demo,10,15,6,180,1.25,True

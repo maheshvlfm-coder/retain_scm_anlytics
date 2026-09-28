@@ -1,0 +1,2 @@
+shipment_id,line_number,sku_id,shipped_quantity,received_quantity
+SHP-00001,99,SKU001,100,120

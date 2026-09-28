@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Generated/local data
+data/*
+!data/sample/
+!data/sample/**
+!data/sample_invalid/
+!data/sample_invalid/**
+!data/raw/
+!data/raw/**
+*.log
+*.tmp
+~$*.xlsx
+
+# Power BI binaries and local caches
+*.pbix
+*.pbit
+.pbi/
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

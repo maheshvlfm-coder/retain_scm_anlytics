@@ -1,0 +1,31 @@
+# Bands are evaluated from top to bottom using simulated stockout probability.
+# lower_bound is inclusive; upper_bound is exclusive except for the final band.
+risk_bands:
+  - code: low
+    label: Low
+    lower_bound: 0.00
+    upper_bound: 0.20
+    sort_order: 1
+    color_hex: "#2E7D32"
+
+  - code: medium
+    label: Medium
+    lower_bound: 0.20
+    upper_bound: 0.40
+    sort_order: 2
+    color_hex: "#F9A825"
+
+  - code: high
+    label: High
+    lower_bound: 0.40
+    upper_bound: 0.70
+    sort_order: 3
+    color_hex: "#EF6C00"
+
+  - code: critical
+    label: Critical
+    lower_bound: 0.70
+    upper_bound: 1.00
+    include_upper_bound: true
+    sort_order: 4
+    color_hex: "#C62828"

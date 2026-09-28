@@ -1,0 +1,26 @@
+# Scenario names and mechanics are frozen for comparable reporting.
+scenarios:
+  baseline:
+    display_name: Baseline
+    description: Observed demand and supplier lead-time behavior.
+    demand_multiplier: 1.0
+    lead_time_multiplier: 1.0
+
+  demand_surge:
+    display_name: Demand surge
+    description: Promotion-style 30 percent increase in demand.
+    demand_multiplier: 1.30
+    lead_time_multiplier: 1.0
+
+  lead_time_delay:
+    display_name: Lead-time delay
+    description: Supplier or transport delay increasing mean lead time by 20 percent.
+    demand_multiplier: 1.0
+    lead_time_multiplier: 1.20
+
+simulation:
+  horizon_days: 90
+  default_iterations: 200
+  convergence_checkpoints: [50, 100, 200, 1000]
+  random_seed: 42
+  reuse_seed_across_scenarios: true

@@ -1,0 +1,2 @@
+demand_date,date_key,location_id,sku_id,demand_quantity,fulfilled_quantity,lost_sales_quantity,promotion_id
+2026-09-27,20260927,STR01,SKU999,10,10,0,

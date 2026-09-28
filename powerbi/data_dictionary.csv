@@ -1,0 +1,43 @@
+table,column,data_type,format,description,key_or_relationship,example
+dim_item,sku,Text,,Stable stock-keeping unit identifier,Primary key,SKU001
+dim_item,sku_name,Text,,Product description,,Shampoo 500ml
+dim_item,category,Text,,Product reporting category,,Personal Care
+dim_item,unit_cost,Decimal number,Currency,Cost per inventory unit,,38.00
+dim_item,unit_price,Decimal number,Currency,Selling price per unit,,48.64
+dim_item,units_per_case,Whole number,"#,0",Order multiple used by policy,,6
+dim_item,default_service_level,Decimal number,0.0%,Target cycle service level,,0.95
+dim_location,location_id,Text,,Stable location identifier,Primary key,STR01
+dim_location,location_name,Text,,Location display name,,Pune Central Store
+dim_location,location_type,Text,,Supplier DC hub or store type,,STORE
+dim_location,city,Text,,Location city,,Pune
+fact_inventory_policy,scenario,Text,,Scenario identifier,Many-to-one to dim_scenario[scenario],baseline
+fact_inventory_policy,snapshot_date,Date,yyyy-mm-dd,Inventory snapshot date,,2026-09-27
+fact_inventory_policy,sku,Text,,Stock-keeping unit,Many-to-one to dim_item[sku],SKU001
+fact_inventory_policy,location_id,Text,,Inventory location,Many-to-one to dim_location[location_id],STR01
+fact_inventory_policy,on_hand_qty,Whole number,"#,0",Physical on-hand quantity,,42
+fact_inventory_policy,in_transit_qty,Whole number,"#,0",Open inbound quantity,,20
+fact_inventory_policy,backorder_qty,Whole number,"#,0",Unfulfilled quantity,,5
+fact_inventory_policy,inventory_position,Decimal number,"#,0.00",On hand plus inbound less allocated and backorders,,57
+fact_inventory_policy,average_daily_demand,Decimal number,"0.00",Scenario-adjusted mean daily demand,,4.25
+fact_inventory_policy,safety_stock,Whole number,"#,0",Combined demand and lead-time safety stock,,19
+fact_inventory_policy,reorder_point,Whole number,"#,0",Demand during lead time plus safety stock,,73
+fact_inventory_policy,target_stock,Whole number,"#,0",Demand over lead time and review period plus safety stock,,102
+fact_inventory_policy,recommended_order_qty,Whole number,"#,0",Target gap adjusted to the case multiple,,48
+fact_inventory_policy,recommended_order_value,Decimal number,Currency,Recommended quantity multiplied by unit cost,,1824.00
+fact_inventory_policy,days_of_supply,Decimal number,"0.0",On-hand quantity divided by average daily demand,,9.9
+fact_simulation_summary,scenario,Text,,Scenario identifier,Many-to-one to dim_scenario[scenario],baseline
+fact_simulation_summary,sku,Text,,Stock-keeping unit,Many-to-one to dim_item[sku],SKU001
+fact_simulation_summary,location_id,Text,,Simulated store,Many-to-one to dim_location[location_id],STR01
+fact_simulation_summary,stockout_probability,Decimal number,0.0%,Share of replenishment cycles with stockout,,0.18
+fact_simulation_summary,expected_shortage_units,Decimal number,"0.0",Expected unmet units over 90 days,,6.4
+fact_simulation_summary,expected_fill_rate,Decimal number,0.0%,Expected fulfilled-demand share,,0.975
+fact_simulation_summary,p95_shortage_units,Decimal number,"0.0",P95 shortage exposure,,10.6
+fact_simulation_summary,risk_band,Text,,Configured risk band,,Low
+fact_simulation_summary,iterations,Whole number,"#,0",Monte Carlo trial count,,200
+run_metadata,run_timestamp,Date/Time,yyyy-mm-dd hh:mm,UTC pipeline execution time,,2026-09-28T12:00:00Z
+run_metadata,iterations,Whole number,"#,0",Monte Carlo trial count,,200
+run_metadata,random_seed,Whole number,"0",Simulation seed,,42
+run_metadata,sample_seed,Whole number,"0",Synthetic data seed,,20260928
+run_metadata,sample_generation_version,Text,,Synthetic generator version,,1.0.0
+run_metadata,warning_count,Whole number,"#,0",Nonfatal validation warnings,,0
+run_metadata,validation_error_count,Whole number,"#,0",Rejected validation errors,,0

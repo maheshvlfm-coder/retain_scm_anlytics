@@ -1,0 +1,17 @@
+{
+  "purpose": "Deliberately invalid rows for validation demonstrations; never load as seed data.",
+  "cases": {
+    "invalid_demand_unknown_sku.csv": "Foreign-key violation: SKU999 does not exist.",
+    "invalid_demand_negative_quantity.csv": "Check violation: demand quantity is negative.",
+    "invalid_purchase_order_duplicate.csv": "Primary-key violation: duplicate order ID.",
+    "invalid_product_service_level.csv": "Check violation: service level is above 1.",
+    "invalid_shipment_line_receipt.csv": "Check violation: received exceeds shipped."
+  },
+  "rows": {
+    "invalid_demand_unknown_sku.csv": 1,
+    "invalid_demand_negative_quantity.csv": 1,
+    "invalid_purchase_order_duplicate.csv": 2,
+    "invalid_product_service_level.csv": 1,
+    "invalid_shipment_line_receipt.csv": 1
+  }
+}

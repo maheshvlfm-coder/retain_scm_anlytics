@@ -1,0 +1,44 @@
+project:
+  name: retail_scm_analytics
+  environment: local
+  timezone: UTC
+
+database:
+  # Credentials are read from .env, never stored here.
+  host_env: DB_HOST
+  port_env: DB_PORT
+  name_env: DB_NAME
+  user_env: DB_USER
+  password_env: DB_PASSWORD
+
+inputs:
+  product_overrides_workbook: data/raw/product_overrides.xlsx
+  lane_overrides_workbook: data/raw/lane_overrides.xlsx
+  sample_directory: data/sample
+
+outputs:
+  csv_directory: data/powerbi
+  encoding: utf-8-sig
+  date_format: "%Y-%m-%d"
+
+model:
+  horizon_days: 90
+  review_period_days: 7
+  default_iterations: 200
+  maximum_recommended_iterations: 1000
+  random_seed: 42
+  default_service_level: 0.95
+  minimum_history_days: 30
+  demand_distribution: empirical_or_poisson
+  lead_time_distribution: empirical_clipped_at_one_day
+
+ordering:
+  round_quantities_to_whole_units: true
+  apply_moq_before_order_multiple: true
+  zero_order_when_inventory_position_at_or_above_target: true
+
+validation:
+  fail_on_duplicate_sku: true
+  fail_on_negative_moq: true
+  fail_on_nonpositive_order_multiple: true
+  warn_on_missing_override: false

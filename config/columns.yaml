@@ -1,0 +1,75 @@
+# Canonical names used between PostgreSQL, Excel, Python, CSV, and Power BI.
+source_columns:
+  item_master:
+    required: [sku, item_name, category, supplier_id, unit_cost, moq, order_multiple]
+  inventory_snapshot:
+    required: [snapshot_date, sku, on_hand_qty, on_order_qty, backorder_qty]
+  demand_history:
+    required: [demand_date, sku, demand_qty]
+  lead_time_history:
+    required: [sku, supplier_id, order_date, receipt_date, lead_time_days]
+  excel_overrides:
+    required: [sku]
+    optional:
+      - service_level
+      - average_lead_time_days
+      - demand_std_daily
+      - lead_time_std_days
+      - moq
+      - order_multiple
+      - active_flag
+      - override_reason
+
+exports:
+  dim_item:
+    grain: one row per sku
+    columns: [sku, item_name, category, supplier_id, supplier_name, unit_cost, moq, order_multiple]
+  fact_inventory_policy:
+    grain: one row per run, scenario, and sku
+    columns:
+      - run_id
+      - run_timestamp
+      - scenario
+      - sku
+      - on_hand_qty
+      - on_order_qty
+      - backorder_qty
+      - inventory_position
+      - average_daily_demand
+      - demand_std_daily
+      - average_lead_time_days
+      - lead_time_std_days
+      - service_level
+      - service_factor
+      - safety_stock
+      - reorder_point
+      - target_stock
+      - recommended_order_qty
+      - recommended_order_value
+      - days_of_supply
+  fact_simulation_summary:
+    grain: one row per run, scenario, and sku
+    columns:
+      - run_id
+      - scenario
+      - sku
+      - horizon_days
+      - iterations
+      - random_seed
+      - stockout_probability
+      - expected_shortage_units
+      - expected_ending_inventory
+      - expected_fill_rate
+      - risk_band
+  run_metadata:
+    grain: one row per pipeline run and scenario
+    columns:
+      - run_id
+      - run_timestamp
+      - scenario
+      - horizon_days
+      - iterations
+      - random_seed
+      - source_row_count
+      - warning_count
+      - pipeline_version

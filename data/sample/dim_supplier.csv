@@ -1,0 +1,3 @@
+supplier_id,supplier_name,location_id,default_lead_days,reliability_pct,active
+SUP01,Western Consumer Products,SUP01,4,94.5,True
+SUP02,Deccan Home Essentials,SUP02,5,91.75,True

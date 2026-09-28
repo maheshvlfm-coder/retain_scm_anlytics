@@ -1,0 +1,91 @@
+{
+  "dataset": "retail_scm_pilot",
+  "generation_version": "1.0.0",
+  "generated_at_utc": "2026-09-28T14:19:25.179142+00:00",
+  "seed": 20260928,
+  "start_date": "2026-04-01",
+  "end_date": "2026-09-27",
+  "days": 180,
+  "network": {
+    "suppliers": 2,
+    "central_dcs": 1,
+    "hubs": 2,
+    "stores": 4,
+    "skus": 20,
+    "active_lanes": 16
+  },
+  "files": [
+    {
+      "path": "data/sample/dim_date.csv",
+      "rows": 180,
+      "sha256": "27059295f06918fcbc8b52712e1bd7560c4feadb37f822198fbeec42aefef07a",
+      "bytes": 9830
+    },
+    {
+      "path": "data/sample/dim_lane.csv",
+      "rows": 16,
+      "sha256": "ff08044fee67907e9e327154e2c3dbd263ffcb60c8194ddfceeee4014a2c51ea",
+      "bytes": 818
+    },
+    {
+      "path": "data/sample/dim_location.csv",
+      "rows": 9,
+      "sha256": "050715fb2a4726061adb1a9cbce7bfbfb9689dd09c8ce5b4490038f43f305b9a",
+      "bytes": 764
+    },
+    {
+      "path": "data/sample/dim_product.csv",
+      "rows": 20,
+      "sha256": "ce04ed8fa0eb02ca7c698dba824bb35fb96991b1349f9cab3eef41e6d537db47",
+      "bytes": 1432
+    },
+    {
+      "path": "data/sample/dim_supplier.csv",
+      "rows": 2,
+      "sha256": "337201164c59baa5fdc88ed8ac972333181eb1cf9a858facc9bf62a9eb6f72b5",
+      "bytes": 177
+    },
+    {
+      "path": "data/sample/fact_demand.csv",
+      "rows": 14400,
+      "sha256": "0a52b6a374dedab28c207a8efa1e3b9030095d0361fa8cda7625e089e4af0618",
+      "bytes": 583136
+    },
+    {
+      "path": "data/sample/fact_inventory_snapshot.csv",
+      "rows": 15960,
+      "sha256": "2ad49fc94845d127f9b86d048853dc06c6ca62fa99ba01fa9f62d84f8966c271",
+      "bytes": 692602
+    },
+    {
+      "path": "data/sample/fact_promotion.csv",
+      "rows": 12,
+      "sha256": "1896fd391d30ba825edd518bb7b9b67d124f609cf296761e6f3b8d6ab690a47c",
+      "bytes": 933
+    },
+    {
+      "path": "data/sample/fact_purchase_order.csv",
+      "rows": 52,
+      "sha256": "cca25199c4a486166fea7f7113d3d4c771ce28aeeef35555244383c8dce97062",
+      "bytes": 2856
+    },
+    {
+      "path": "data/sample/fact_purchase_order_line.csv",
+      "rows": 156,
+      "sha256": "2488ec9ef3f431725309025c4177a0533bae71eabf3503c50fb7ea7ba6e5dd85",
+      "bytes": 5046
+    },
+    {
+      "path": "data/sample/fact_shipment.csv",
+      "rows": 416,
+      "sha256": "b7d0d6a916b47865ed51f0e37b0be58cc57aa966cd00d07fdfd79a1c82835277",
+      "bytes": 25800
+    },
+    {
+      "path": "data/sample/fact_shipment_line.csv",
+      "rows": 1248,
+      "sha256": "3a216bd72ccb5d1c9d58fc2c4817c3ae6c82fd7b610f580ab5fcfddbaca7ce48",
+      "bytes": 33538
+    }
+  ]
+}
